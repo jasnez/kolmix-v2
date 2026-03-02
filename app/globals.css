@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Spice Warmth – KolMix redesign (Tailwind v4 CSS-first) */
+@theme inline {
+  /* next/font postavlja --font-sans i --font-display na html; referenciramo ih ovdje */
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+  --font-display: var(--font-display), Georgia, serif;
+
+  /* Boje – Spice Warmth paleta */
+  --color-kolmix-primary: #C23B22;
+  --color-kolmix-secondary: #D4870E;
+  --color-kolmix-accent1: #5B8C3E;
+  --color-kolmix-accent2: #8B4E2A;
+  --color-kolmix-dark: #1C1410;
+  --color-kolmix-light: #FBF5EC;
+  --color-kolmix-neutral: #F0E6D4;
+  --color-kolmix-text: #3D2E1F;
+  --color-kolmix-footer: #12100E;
+
+  /* Pozadinske slike / gradijenti */
+  --background-image-spice-gradient: linear-gradient(135deg, #C23B22 0%, #D4870E 50%, #8B4E2A 100%);
+  --background-image-body-gradient: linear-gradient(180deg, #FBF5EC 0%, #F0E6D4 100%);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply antialiased text-kolmix-text bg-kolmix-light;
+    font-family: var(--font-sans), system-ui, sans-serif;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display), Georgia, serif;
+  }
+}

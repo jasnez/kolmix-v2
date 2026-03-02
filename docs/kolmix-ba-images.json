@@ -1,0 +1,41 @@
+{
+  "scrapedAt": "2026-03-02T21:09:18.380Z",
+  "baseUrl": "https://www.kolmix.ba",
+  "summary": {
+    "imgTags": 24,
+    "backgroundUrls": 1,
+    "linkHrefs": 1
+  },
+  "imgSrc": [
+    "https://kolmix.ba/wp-content/uploads/2021/09/logo-kolmix.png",
+    "https://www.kolmix.ba/wp-content/polylang/en_GB.png",
+    "https://kolmix.ba/wp-content/uploads/2025/09/sliderb.webp",
+    "https://kolmix.ba/wp-content/uploads/2021/10/Kolmix-1920x800-Dodatak-jelima-ОК.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/10/slider-mixes.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/09/slider-3b.jpg",
+    "https://kolmix.ba/wp-content/uploads/2025/12/mobile-slide-DEC-1.webp",
+    "https://kolmix.ba/wp-content/uploads/2021/10/bg_1_mobile.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/10/bg_mobile_2.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/10/br_mobile_3.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/09/brand-kolmix.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/09/brand-mixes.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/09/brand-pomoc.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/09/brand-premium.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/09/home-new-1.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/09/page-hero-1.jpg",
+    "https://kolmix.ba/wp-content/uploads/2023/09/zacini-new2.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/10/novi_proizvodi.jpg",
+    "https://kolmix.ba/wp-content/uploads/2025/08/Homepage-grupna-supe_2.png",
+    "https://kolmix.ba/wp-content/uploads/2021/09/ruke.png",
+    "https://kolmix.ba/wp-content/uploads/2022/02/vj-02022022.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/10/kolmix-keln.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/09/tmp-novost-3.jpg",
+    "https://kolmix.ba/wp-content/uploads/2021/10/kolmix-katalog-new1.jpg"
+  ],
+  "bgUrl": [
+    "https://kolmix.ba/wp-content/uploads/2021/10/PAGE-HERO-1a.jpg"
+  ],
+  "linkHrefs": [
+    "https://kolmix.ba/wp-content/uploads/2021/10/logof.png"
+  ]
+}

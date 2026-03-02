@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "description": "Mapiranje slika po dijelovima stranice za KolMix redesign",
+  "sections": {
+    "logo": {
+      "path": "/images/logo-kolmix.png",
+      "files": ["logo-kolmix.png"],
+      "dimensions": { "height": "40-60px ili SVG" },
+      "alt": "KolMix – početna"
+    },
+    "hero": {
+      "path": "/images/hero/",
+      "files": [
+        "slide-1-supe.webp",
+        "slide-1-supe-mobile.webp",
+        "slide-2-zacini.webp",
+        "slide-2-zacini-mobile.webp",
+        "slide-3-mixes.webp",
+        "slide-3-mixes-mobile.webp",
+        "slide-4-dresing.webp",
+        "slide-4-dresing-mobile.webp"
+      ],
+      "dimensions": { "desktop": "1920x800", "mobile": "828x1104" },
+      "responsiveWidths": [640, 828, 1200, 1920]
+    },
+    "brands": {
+      "path": "/images/brands/",
+      "files": ["kolmix.jpg", "mixes.jpg", "pomoc.jpg", "premium.jpg"],
+      "dimensions": "800x1000 do 1200x1500 (4:5)",
+      "alt": {
+        "kolmix.jpg": "KolMix – začini, supe, dresing",
+        "mixes.jpg": "Mixes – mješavine začina",
+        "pomoc.jpg": "Pomoć pri kuhanju – začini u staklu",
+        "premium.jpg": "Premium Gastro – profesionalno pakovanje"
+      }
+    },
+    "features": {
+      "path": "/images/features/",
+      "files": [
+        "dodatak-jelima.jpg",
+        "zacini-staklo.jpg",
+        "supe-grupna.png",
+        "novi_proizvodi.jpg"
+      ],
+      "dimensions": "min 800x600",
+      "responsiveWidths": [400, 640, 800]
+    },
+    "featured": {
+      "path": "/images/featured/",
+      "files": ["novi-proizvodi.jpg"],
+      "dimensions": "min 800x600"
+    },
+    "categories": {
+      "path": "/images/categories/",
+      "files": ["zacini.jpg", "supe.jpg", "pomoc-kuhanje.jpg"],
+      "usage": "Iz naše ponude 2 – kartice kategorija",
+      "dimensions": "800x600"
+    },
+    "ponuda3": {
+      "path": "/images/ponuda3/",
+      "files": ["ponuda3-hero.jpg", "ponuda3-zacini.jpg", "ponuda3-supe.jpg", "ponuda3-pomoc.jpg"],
+      "usage": "Iz naše ponude 3 – hero + bento grid",
+      "dimensions": { "hero": "1200x1600", "bento": "700-900x600-800" }
+    },
+    "og": {
+      "path": "/",
+      "files": ["og.png"],
+      "dimensions": "1200x630"
+    }
+  },
+  "kolmixBaSource": {
+    "hero": [
+      "sliderb.webp",
+      "Kolmix-1920x800-Dodatak-jelima-ОК.jpg",
+      "slider-mixes.jpg",
+      "slider-3b.jpg",
+      "mobile-slide-DEC-1.webp",
+      "bg_1_mobile.jpg",
+      "bg_mobile_2.jpg",
+      "br_mobile_3.jpg"
+    ],
+    "brands": ["brand-kolmix.jpg", "brand-mixes.jpg", "brand-pomoc.jpg", "brand-premium.jpg"],
+    "features": ["home-new-1.jpg", "zacini-new2.jpg", "novi_proizvodi.jpg", "Homepage-grupna-supe_2.png"]
+  }
+}
